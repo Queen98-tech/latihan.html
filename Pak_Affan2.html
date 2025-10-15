@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 1 PROBOLINGGO</title>
+    <style>
+        /* CSS DARI KODE SEBELUMNYA */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #ccc;
+        }
+        .logo-img {
+            width: 80px;
+            height: auto;
+        }
+        h1 {
+            color: #333;
+            font-size: 1.8em;
+            margin-top: 5px;
+        }
+        .nav-menu {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #f8f8f8;
+            margin-bottom: 20px;
+        }
+        .nav-menu a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        /* Bagian Sambutan (Banner Besar) */
+        .sambutan-area {
+            margin-top: 20px;
+        }
+        .sambutan {
+            background-image: url('banner-SELAMAT-DATANG.jpg'); /* PASTIKAN NAMA FILE INI TEPAT */
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .sambutan-text {
+            display: none; 
+        }
+        .sambutan-detail {
+            padding: 20px 10px;
+        }
+        .sambutan-detail h3 {
+            color: #d9534f;
+            text-align: center;
+        }
+        .sambutan-detail p {
+            text-align: justify;
+        }
+        
+        /* Bagian Kompetensi Keahlian (Ikon) */
+        .kompetensi {
+            text-align: center;
+            padding: 20px 0;
+        }
+        .kompetensi h3 {
+            color: #d9534f;
+            margin-top: 20px;
+        }
+        .kompetensi-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        .keahlian-item {
+            width: 18%;
+            text-align: center;
+            font-size: 0.8em;
+            margin: 10px 0;
+        }
+        .keahlian-item img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            margin-bottom: 5px;
+            border: 1px solid #ccc;
+        }
+
+        /* Bagian Ekstrakurikuler */
+        .ekskul {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+        }
+        .ekskul h2 {
+            color: #333;
+        }
+        .video-placeholder {
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            aspect-ratio: 16 / 9;
+        }
+        .video-placeholder iframe {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #ccc;
+        }
+        .ekskul-table {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        .ekskul-table th, .ekskul-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            vertical-align: top;
+            font-size: 0.9em;
+        }
+        .ekskul-table th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        /* Form Kontak */
+        .kontak {
+            margin-top: 40px;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .kontak h3 {
+            color: #d9534f;
+        }
+        .kontak-form {
+            width: 60%;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+        .kontak-form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .kontak-form input[type="text"],
+        .kontak-form input[type="email"],
+        .kontak-form textarea {
+            width: 95%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .kontak-form button {
+            background-color: #5cb85c;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            float: right;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <img src="logo.gif" alt="Logo SMKN 1 Probolinggo" class="logo-img">
+        <h1>SELAMAT DATANG DI WEBSITE SMKN 1 PROBOLINGGO</h1>
+    </header>
+
+    <nav class="nav-menu">
+        <a href="#sambutan-detail">Sambutan Kepala Sekolah</a>
+        <a href="#kompetensi">Kompetensi Keahlian</a>
+        <a href="#">Profil Sekolah</a>
+        <a href="#kontak">Kontak Kami</a>
+        <a href="#">Kontak Kerja</a>
+    </nav>
+
+    <section class="sambutan-area">
+        <div class="sambutan">
+            <div class="sambutan-text">
+                </div>
+        </div>
+        
+        <div id="sambutan-detail">
+            <h3 style="margin-top: 20px;">SAMBUTAN KEPALA SEKOLAH</h3>
+            <p style="text-align: justify; padding: 0 10px;">Assalamu'alaikum Warahmatullahi Wabarakatuh. Selamat Datang di website Sekolah SMKN 1 Probolinggo. Dengan harapan bisa menyajikan informasi baik dilingkungan Sekolah maupun diluar Lingkungan Sekolah. SMKN 1 Probolinggo terus berupaya menjadi sekolah yang... (Teks sambutan dipotong untuk ringkasan). Kami mengajak seluruh... (lanjutan teks). Semoga website ini bisa bermanfaat.</p>
+        </div>
+    </section>
+
+    <section id="kompetensi" class="kompetensi">
+        <h3>KOMPETENSI KEAHLIAN SMKN 1 PROBOLINGGO</h3>
+        <div class="kompetensi-list">
+            
+            <div class="keahlian-item"><img src="rpl.jpg" alt="Software Engineering">Rekayasa Perangkat Lunak</div>
+            <div class="keahlian-item"><img src="akuntansi.jpg" alt="Accounting">Akuntansi</div>
+            <div class="keahlian-item"><img src="bdp.jpg" alt="Marketing">Marketing</div>
+            <div class="keahlian-item"><img src="otkp.jpg" alt="Office Administration">Administrasi Perkantoran</div>
+            <div class="keahlian-item"><img src="lp.jpg" alt="Banking">Layanan Perbankan</div>
+        </div>
+    </section>
+    
+    <hr style="margin: 30px 0;">
+
+    <section class="ekskul">
+        <h2>EKSTRAKURIKULER</h2>
+
+        <div class="video-placeholder">
+            <iframe
+                src="https://www.youtube.com/embed/gA3Kj-tEwzQ"
+                title="SMKN 1 Probolinggo Video Profil Contoh"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <table class="ekskul-table">
+            <thead>
+                <tr>
+                    <th>OLAHRAGA</th>
+                    <th>KESENIAN</th>
+                    <th>UMUM</th>
+                    <th>PILIHAN</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. FUTSAL<br>2. VOLY<br>3. SENAM IKRAR<br>4. PENCAK SILAT</td>
+                    <td>1. KARAWITAN<br>2. TARI<br>3. MUSIK<br>4. BATIK</td>
+                    <td>1. PRAMUKA<br>2. PMR<br>3. KUPSIS<br>4. KIR</td>
+                    <td>1. REMAJA MASJID<br>2. REMAJA GEREJA<br>3. REMAJA PURA<br>4. REMAJA KLIL</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="kontak" class="kontak">
+        <h3>HUBUNGI KAMI</h3>
+        <form class="kontak-form">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
+
+            <label for="telp">No. Telp / Handphone</label>
+            <input type="text" id="telp" name="telp">
+
+            <label for="alamat">Alamat</label>
+            <textarea id="alamat" name="alamat"></textarea>
+
+            <button type="submit">KIRIM</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; font-size: 0.8em; margin-top: 20px;">
+        SMKN 1 PROBOLINGGO © 2020 All Right Reserved
+    </footer>
+
+</div>
+
+</body>
+</html>
